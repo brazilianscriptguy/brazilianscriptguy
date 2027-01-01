@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="44" viewBox="0 0 300 44" role="img" aria-label="GroupPolicyObjects-Templates">
+  <title>GroupPolicyObjects-Templates</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#18283B"/><stop offset="1" stop-color="#101C2C"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="299" height="43" rx="9" fill="url(#panel)" stroke="#354C65"/>
+  <rect x="6" y="6" width="32" height="32" rx="7" fill="#142335" stroke="#F6C66A" stroke-opacity=".58"/>
+  <g transform="translate(10 10)" fill="none" stroke="#F6C66A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 4h14v17H5zM8 8h8M8 12h8M8 16h8"/><path d="M10 6.5v3M14 10.5v3M11 14.5v3" stroke-width="2.6"/>
+  </g>
+  <text x="49" y="22" dominant-baseline="central" fill="#F2F6FC" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="600">GroupPolicyObjects-Templates</text>
+  <path d="M49 35h239" stroke="#F6C66A" stroke-opacity=".25" stroke-width="1" stroke-linecap="round"/>
+</svg>

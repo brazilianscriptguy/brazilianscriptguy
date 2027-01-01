@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="44" viewBox="0 0 300 44" role="img" aria-label="ADCS-Management-Tools">
+  <title>ADCS-Management-Tools</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#18283B"/><stop offset="1" stop-color="#101C2C"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="299" height="43" rx="9" fill="url(#panel)" stroke="#354C65"/>
+  <rect x="6" y="6" width="32" height="32" rx="7" fill="#142335" stroke="#57C7F5" stroke-opacity=".58"/>
+  <g transform="translate(10 10)" fill="none" stroke="#57C7F5" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3.5h10l4 4V18H5z"/><path d="M15 3.5v4h4M8 10h7M8 13h4"/><circle cx="15.5" cy="17.5" r="3.3" fill="#142335"/><path d="m13.7 20.2-.7 3 2.5-1.4 2.5 1.4-.7-3"/>
+  </g>
+  <text x="49" y="22" dominant-baseline="central" fill="#F2F6FC" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="600">ADCS-Management-Tools</text>
+  <path d="M49 35h239" stroke="#57C7F5" stroke-opacity=".25" stroke-width="1" stroke-linecap="round"/>
+</svg>
