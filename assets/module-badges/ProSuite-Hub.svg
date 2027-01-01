@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="44" viewBox="0 0 300 44" role="img" aria-label="ProSuite-Hub">
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="50" viewBox="0 0 340 50" role="img" aria-label="ProSuite-Hub">
   <title>ProSuite-Hub</title>
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
       <stop stop-color="#18283B"/><stop offset="1" stop-color="#101C2C"/>
     </linearGradient>
   </defs>
-  <rect x=".5" y=".5" width="299" height="43" rx="9" fill="url(#panel)" stroke="#354C65"/>
-  <rect x="6" y="6" width="32" height="32" rx="7" fill="#142335" stroke="#75D6FF" stroke-opacity=".58"/>
-  <g transform="translate(10 10)" fill="none" stroke="#75D6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <rect x=".5" y=".5" width="339" height="49" rx="9" fill="url(#panel)" stroke="#354C65"/>
+  <rect x="7" y="8" width="34" height="34" rx="7" fill="#142335" stroke="#75D6FF" stroke-opacity=".58"/>
+  <g transform="translate(12 13)" fill="none" stroke="#75D6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 12V4M12 12l-7 7M12 12l7 7"/><circle cx="12" cy="12" r="3.5" fill="#142335"/><rect x="9" y="1.5" width="6" height="5" rx="1.2" fill="#142335"/><rect x="1.5" y="17" width="6" height="5" rx="1.2" fill="#142335"/><rect x="16.5" y="17" width="6" height="5" rx="1.2" fill="#142335"/>
   </g>
-  <text x="49" y="22" dominant-baseline="central" fill="#F2F6FC" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="600">ProSuite-Hub</text>
-  <path d="M49 35h239" stroke="#75D6FF" stroke-opacity=".25" stroke-width="1" stroke-linecap="round"/>
+  <text x="52" y="25" dominant-baseline="central" fill="#F2F6FC" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">ProSuite-Hub</text>
+  <path d="M52 42h276" stroke="#75D6FF" stroke-opacity=".25" stroke-width="1" stroke-linecap="round"/>
 </svg>
