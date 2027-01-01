@@ -21,7 +21,18 @@ I am also a **published author and researcher** in Windows event-log analysis, a
 
 > *“My mission is to engineer secure, resilient, and scalable solutions that strengthen trust, governance, and operational excellence.”*
 
-**Explore:** [Expertise](#expertise) · [Flagship Project](#flagship-project) · [Modules](#modules) · [Engineering](#engineering) · [Delivery](#delivery) · [Quality](#quality) · [Research](#research) · [Certifications](#certifications) · [Activity](#activity) · [Contribute](#contribute)
+**Explore:**
+
+[![Expertise](https://img.shields.io/badge/Expertise-3978AD?style=flat-square)](#expertise)
+[![Flagship Project](https://img.shields.io/badge/Flagship%20Project-3978AD?style=flat-square)](#flagship-project)
+[![Modules](https://img.shields.io/badge/Modules-3978AD?style=flat-square)](#modules)
+[![Engineering](https://img.shields.io/badge/Engineering-3978AD?style=flat-square)](#engineering)
+[![Delivery](https://img.shields.io/badge/Delivery-3978AD?style=flat-square)](#delivery)
+[![Quality](https://img.shields.io/badge/Quality-3978AD?style=flat-square)](#quality)
+[![Research](https://img.shields.io/badge/Research-3978AD?style=flat-square)](#research)
+[![Certifications](https://img.shields.io/badge/Certifications-3978AD?style=flat-square)](#certifications)
+[![Activity](https://img.shields.io/badge/Activity-3978AD?style=flat-square)](#activity)
+[![Contribute](https://img.shields.io/badge/Contribute-3978AD?style=flat-square)](#contribute)
 
 ---
 
@@ -82,7 +93,13 @@ I am also a **published author and researcher** in Windows event-log analysis, a
 
 The suite is organized into **ten functional modules**, including specialist toolsets within `SysAdmin-Tools`. It serves administrators and engineers who need practical tools for managing identities, maintaining infrastructure, and producing useful operational records.
 
-**Explore the project:** [Documentation](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite#readme) · [Releases](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/releases) · [Changelog](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/CHANGELOG.md) · [Citation metadata](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/CITATION.cff) · [Contributing](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/.github/CONTRIBUTING.md)
+**Explore the project:**
+
+[![Documentation](https://img.shields.io/badge/Documentation-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite#readme)
+[![Releases](https://img.shields.io/badge/Releases-2088FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/releases)
+[![Changelog](https://img.shields.io/badge/Changelog-3978AD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/CHANGELOG.md)
+[![Citation Metadata](https://img.shields.io/badge/Citation%20Metadata-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/CITATION.cff)
+[![Contributing](https://img.shields.io/badge/Contributing-3DA639?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/.github/CONTRIBUTING.md)
 
 **Software citation:** [DOI: 10.5281/zenodo.18487320](https://doi.org/10.5281/zenodo.18487320). Version information for academic citation is maintained in `CITATION.cff`.
 
@@ -144,7 +161,9 @@ The suite is organized into **ten functional modules**, including specialist too
 
 **Inspect the delivered artifacts:** release pages expose the available ZIP archives and SHA256 manifests. NuGet publication is tracked by its own workflow; package contents and outcomes should be checked in the corresponding release or workflow run.
 
-[Browse release assets](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/releases) · [Read the changelog](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/CHANGELOG.md) · [View all workflow runs](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/actions)
+[![Browse Release Assets](https://img.shields.io/badge/Browse%20Release%20Assets-2088FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/releases)
+[![Read Changelog](https://img.shields.io/badge/Read%20Changelog-3978AD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/CHANGELOG.md)
+[![All Workflow Runs](https://img.shields.io/badge/All%20Workflow%20Runs-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/actions)
 
 ---
 
@@ -195,7 +214,9 @@ The badges below link to tools, workflow runs, and reports. **Workflow execution
 
 **Gitleaks currently runs in report-only mode.** Its workflow publishes findings and SARIF reports; a successful run alone does not establish that the scan found no secrets.
 
-For vulnerability reports, follow the project's [security policy](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/.github/SECURITY.md).
+For vulnerability reports, follow the project's security policy.
+
+[![Security Policy](https://img.shields.io/badge/Security%20Policy-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/.github/SECURITY.md)
 
 ---
 
@@ -331,7 +352,8 @@ Keywords: **Log Auditing · Digital Forensics · Event Logs · Security Monitori
 [![GitHub Repositories](https://img.shields.io/badge/Repositories-Explore-24292F?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/brazilianscriptguy?tab=repositories)
 [![PowerShell Projects](https://img.shields.io/badge/PowerShell-Projects-3975C6?style=for-the-badge&logo=powershell&logoColor=white&labelColor=224D87)](https://github.com/brazilianscriptguy?tab=repositories)
 
-[View the native GitHub contribution timeline](https://github.com/brazilianscriptguy?tab=overview) · [Browse repositories](https://github.com/brazilianscriptguy?tab=repositories)
+[![Contribution Timeline](https://img.shields.io/badge/Contribution%20Timeline-3978AD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy?tab=overview)
+[![Browse Repositories](https://img.shields.io/badge/Browse%20Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy?tab=repositories)
 
 ---
 
@@ -339,7 +361,10 @@ Keywords: **Log Auditing · Digital Forensics · Event Logs · Security Monitori
 
 ## 🤝 Support, Sponsorship & Contributions
 
-**Contribute to the tools:** [report an issue](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/issues), improve documentation, or submit a focused pull request using the [contribution guide](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/.github/CONTRIBUTING.md).
+**Contribute to the tools:** report an issue, improve documentation, or submit a focused pull request using the contribution guide.
+
+[![Report an Issue](https://img.shields.io/badge/Report%20an%20Issue-D45B26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/issues)
+[![Contribution Guide](https://img.shields.io/badge/Contribution%20Guide-3DA639?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/.github/CONTRIBUTING.md)
 
 **Connect professionally:** I welcome exchanges on identity architecture, Windows automation, event-log analysis, and digital forensics through [LinkedIn](https://www.linkedin.com/in/brazilianscriptguy/) or [email](mailto:luizhamilton.lhr@gmail.com).
 
@@ -354,4 +379,4 @@ Keywords: **Log Auditing · Digital Forensics · Event Logs · Security Monitori
 
 ---
 
-© 2026 Luiz Hamilton Silva · [MIT License](LICENSE.txt) · [@brazilianscriptguy](https://github.com/brazilianscriptguy)
+© 2027 Luiz Hamilton Silva · [![MIT License](https://img.shields.io/badge/MIT%20License-3DA639?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE.txt) · [![@brazilianscriptguy](https://img.shields.io/badge/%40brazilianscriptguy-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/brazilianscriptguy)
