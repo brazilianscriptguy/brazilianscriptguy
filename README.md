@@ -191,12 +191,15 @@ The English descriptions below summarize works originally published in Portugues
 
 **2026**
 
-[![WB Editora](https://img.shields.io/badge/WB%20Editora-Publisher-008C95?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=005F73)](https://wbeduca.com.br/pt/cursos/ebook-tratado-de-investigacao-forense) [![Chapter](https://img.shields.io/badge/Chapter-09-526B87?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=34475F)](https://wbeduca.com.br/pt/cursos/ebook-tratado-de-investigacao-forense)
+[![WB Editora](https://img.shields.io/badge/WB%20Editora-Publisher-008C95?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=005F73)](https://wbeduca.com.br/pt/cursos/ebook-tratado-de-investigacao-forense) [![Chapter](https://img.shields.io/badge/Chapter-09-526B87?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=34475F)](https://wbeduca.com.br/pt/cursos/ebook-tratado-de-investigacao-forense) [![Print ISBN](https://img.shields.io/badge/Print%20ISBN-978--65--975635--7--9-526B87?style=for-the-badge&logo=bookstack&labelColor=34475F&logoColor=white)](https://wbeduca.com.br/pt/cursos/ebook-tratado-de-investigacao-forense) [![eBook ISBN](https://img.shields.io/badge/eBook%20ISBN-978--65--975635--6--2-526B87?style=for-the-badge&logo=bookstack&labelColor=34475F&logoColor=white)](https://wbeduca.com.br/pt/cursos/ebook-tratado-de-investigacao-forense) [![CBL ISBN Lookup](https://img.shields.io/badge/CBL-ISBN%20Lookup-008C95?style=for-the-badge&logo=readthedocs&labelColor=005F73&logoColor=white)](https://www.cblservicos.org.br/isbn/pesquisa/)
 
 **Luiz Hamilton Roberto da Silva**  
 **_Forensic Analysis of Event Logs in MS-Windows Environments: From EVTX Structure to Digital Evidence_**  
 Original title: *Análise forense de logs de eventos em ambientes MS-Windows: da estrutura EVTX à evidência digital*.  
-In *Tratado de Investigação Forense — Volume I: da aquisição de evidências à reconstrução de eventos digitais*, Chapter 9. WB Editora, 2026.
+In *Tratado de Investigação Forense — Volume 1: da aquisição de evidências à reconstrução de eventos digitais*, Chapter 9. WB Editora, 2026.  
+Edited by Emerson Wendt, Alesandro Gonçalves Barreto, and Jorge Ramos de Figueiredo.  
+Print edition: **336 pages** · ISBN: **978-65-975635-7-9** · ISBN-10: **6597563573**  
+eBook edition: **EPUB** · ISBN: **978-65-975635-6-2**
 
 > Discusses the structure of Windows EVTX records, forensic interpretation of security events, structured evidence extraction, and correlation of activity for digital investigations.
 
