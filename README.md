@@ -41,7 +41,7 @@ I am also a **published author and researcher** in Windows event-log analysis, a
 [![GitHub](https://img.shields.io/badge/GitHub-@brazilianscriptguy-24292F?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/brazilianscriptguy)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fbrazilianscriptguy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=004182)](https://www.linkedin.com/in/brazilianscriptguy/)
 [![YouTube](https://img.shields.io/badge/YouTube-@brazilianscriptguy-FF0033?style=for-the-badge&logo=youtube&logoColor=white&labelColor=CC0000)](https://www.youtube.com/@brazilianscriptguy)
-[![X](https://img.shields.io/badge/X-@brazscriptguy-14171A?style=for-the-badge&logo=x&logoColor=white&labelColor=000000)](https://x.com/brazscriptguy) [![Instagram](https://img.shields.io/badge/Instagram-@tettraforensics-C13584?style=for-the-badge&logo=instagram&logoColor=white&labelColor=833AB4)](https://www.instagram.com/tettraforensics) [![WhatsApp](https://img.shields.io/badge/WhatsApp-PowerShellBR-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=128C7E)](https://whatsapp.com/channel/0029VaEgqC50G0XZV1k4Mb1c) [![Email](https://img.shields.io/badge/Email-luizhamilton.lhr%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=B3261E)](mailto:luizhamilton.lhr@gmail.com) [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--3705--7468-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=6C9A20)](https://orcid.org/0000-0003-3705-7468)
+[![X](https://img.shields.io/badge/X-@brazscriptguy-14171A?style=for-the-badge&logo=x&logoColor=white&labelColor=000000)](https://x.com/brazscriptguy) [![Instagram](https://img.shields.io/badge/Instagram-@tettraforensics-C13584?style=for-the-badge&logo=instagram&logoColor=white&labelColor=833AB4)](https://www.instagram.com/tettraforensics) [![WhatsApp](https://img.shields.io/badge/WhatsApp-PowerShellBR-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=128C7E)](https://whatsapp.com/channel/0029VaEgqC50G0XZV1k4Mb1c) [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--3705--7468-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=6C9A20)](https://orcid.org/0000-0003-3705-7468)
 [![Lattes CV](https://img.shields.io/badge/Lattes%20CV-0191525072495482-008C95?style=for-the-badge&logo=academia&logoColor=white&labelColor=005F73)](https://busca-cv-lattes.cnpq.br/curriculo/0191525072495482) [![Amapá landmark](https://img.shields.io/badge/Amap%C3%A1-Amazonian%20Stonehenge-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=174EA6)](https://www.google.com/maps/search/?api=1&query=2%C2%B037'13.0%22N+51%C2%B000'35.2%22W) ![Time](https://img.shields.io/static/v1?label=Time&message=UTC%20-03%3A00&color=198754&labelColor=146C43&style=for-the-badge&logo=clockify&logoColor=white)
 
 ---
@@ -366,7 +366,7 @@ Keywords: **Log Auditing · Digital Forensics · Event Logs · Security Monitori
 [![Report an Issue](https://img.shields.io/badge/Report%20an%20Issue-D45B26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/issues)
 [![Contribution Guide](https://img.shields.io/badge/Contribution%20Guide-3DA639?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/.github/CONTRIBUTING.md)
 
-**Connect professionally:** I welcome exchanges on identity architecture, Windows automation, event-log analysis, and digital forensics through [LinkedIn](https://www.linkedin.com/in/brazilianscriptguy/) or [email](mailto:luizhamilton.lhr@gmail.com).
+**Connect professionally:** I welcome exchanges on identity architecture, Windows automation, event-log analysis, and digital forensics through [LinkedIn](https://www.linkedin.com/in/brazilianscriptguy/).
 
 **Support continued development:** if these tools are useful in your work, the channels below provide ways to support the project.
 
@@ -375,7 +375,7 @@ Keywords: **Log Auditing · Digital Forensics · Event Logs · Security Monitori
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-E3B800?style=for-the-badge&logo=buymeacoffee&labelColor=916F00&logoColor=white)](https://buymeacoffee.com/brazilianscriptguy)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-229BD1?style=for-the-badge&logo=kofi&labelColor=15668B&logoColor=white)](https://ko-fi.com/brazilianscriptguy)
 [![GoFundMe](https://img.shields.io/badge/GoFundMe-Donate-00A85C?style=for-the-badge&logo=gofundme&labelColor=006F3D&logoColor=white)](https://www.gofundme.com/f/brazilianscriptguy)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&labelColor=B3261E&logoColor=white)](mailto:luizhamilton.lhr@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fbrazilianscriptguy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=004182)](https://www.linkedin.com/in/brazilianscriptguy/)
 
 ---
 
