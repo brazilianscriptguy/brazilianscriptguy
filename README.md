@@ -75,6 +75,16 @@ The suite is organized into **ten canonical module distributions**, including sp
 
 <a name="modules"></a>
 
+## 🤝 Partnerships & Commercial Collaboration
+
+Open to collaboration with Microsoft ecosystem integrators, MSPs and enterprise engineering teams for identity modernization, Windows automation, PKI lifecycle management, custom development and supported deployments.
+
+Potential engagements include scoped architecture assessments, isolated pilots, custom integrations, co-development and deployment support. The project is independently maintained under the MIT License; any commercial engagement is separate and scoped by mutual agreement. No Microsoft affiliation, certification, deployment acceptance or customer adoption is implied.
+
+[![Partnerships](https://img.shields.io/badge/Partnerships-3978AD?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/blob/main/PARTNERS.md) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161B22)](https://www.linkedin.com/in/brazilianscriptguy/) [![Project Discussions](https://img.shields.io/badge/Project%20Discussions-2088FF?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/discussions) [![Source Release](https://img.shields.io/badge/Source%20Release-v2.0.2-3978AD?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/releases/tag/v2.0.2) [![NuGet](https://img.shields.io/badge/NuGet-2.0.2-004880?style=for-the-badge&logo=nuget&logoColor=white&labelColor=161B22)](https://github.com/brazilianscriptguy/Windows-SysAdmin-ProSuite/pkgs/nuget/windows-sysadmin-prosuite) [![Source DOI](https://img.shields.io/badge/Source%20DOI-v2.0.2-1682D4?style=for-the-badge&logo=zenodo&logoColor=white&labelColor=161B22)](https://doi.org/10.5281/zenodo.25901360)
+
+---
+
 ## 💻 Suite Modules
 
 | Module | Description | Key Capabilities |
